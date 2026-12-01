@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - entityqueue.entity_queue.featured_content
     - media.type.audio
     - media.type.document
     - media.type.file
