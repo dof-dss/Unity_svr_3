@@ -3,7 +3,22 @@ langcode: en
 status: true
 dependencies:
   config:
+    - block_content.type.accordion_menu
+    - block_content.type.banner_deep
+    - block_content.type.basic_block
+    - block_content.type.card_contact
+    - block_content.type.card_nested_standard
+    - block_content.type.card_nested_wide
+    - block_content.type.card_standard
+    - block_content.type.card_wide
+    - block_content.type.information_notice
+    - block_content.type.plain_cards
+    - block_content.type.text
+    - block_content.type.video
+    - block_content.type.video_and_caption
     - core.entity_view_display.node.landing_page.default
+    - entityqueue.entity_queue.board_members_queue
+    - entityqueue.entity_queue.homepage_block_bundle
     - filter.format.basic_html
     - media.type.audio
     - media.type.document
@@ -13,6 +28,7 @@ dependencies:
     - node.type.basic_page
     - node.type.board_member
     - node.type.feature
+    - node.type.institutions
     - node.type.landing_page
     - node.type.news
     - node.type.publication
