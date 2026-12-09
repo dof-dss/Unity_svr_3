@@ -32,12 +32,11 @@ settings:
       - redo
       - '|'
       - specialCharacters
-      - fullScreen
       - sourceEditing
+      - fullscreen
   plugins:
     ckeditor5_heading:
       enabled_headings:
-        - address
         - heading2
         - heading3
         - heading4

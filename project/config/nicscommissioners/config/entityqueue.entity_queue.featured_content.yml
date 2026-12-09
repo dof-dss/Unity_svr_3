@@ -6,6 +6,7 @@ dependencies:
     - node
 id: featured_content
 label: 'Featured Content'
+description: null
 handler: simple
 handler_configuration: {  }
 entity_settings:

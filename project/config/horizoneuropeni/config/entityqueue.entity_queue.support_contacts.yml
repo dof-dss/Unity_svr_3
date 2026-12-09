@@ -6,6 +6,7 @@ dependencies:
     - node
 id: support_contacts
 label: 'Support Contacts'
+description: null
 handler: simple
 handler_configuration: {  }
 entity_settings:

@@ -6,6 +6,7 @@ dependencies:
     - node
 id: ni_success_stories
 label: 'NI Success Stories'
+description: null
 handler: simple
 handler_configuration: {  }
 entity_settings:

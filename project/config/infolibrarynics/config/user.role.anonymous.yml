@@ -5,6 +5,7 @@ dependencies:
   config:
     - filter.format.restricted_html
   module:
+    - book
     - eu_cookie_compliance
     - filter
     - media
