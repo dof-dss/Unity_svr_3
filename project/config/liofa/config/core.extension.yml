@@ -4,7 +4,6 @@ langcode: en
 module:
   address: 0
   admin_toolbar: 0
-  admin_toolbar_links_access_filter: 0
   admin_toolbar_tools: 0
   allowed_formats: 0
   antibot: 0
@@ -16,7 +15,6 @@ module:
   ckeditor5: 0
   ckeditor5_allowed_html: 0
   ckeditor5_premium_features: 0
-  ckeditor5_premium_features_fullscreen: 0
   ckeditor5_premium_features_import_word: 0
   clientside_validation: 0
   clientside_validation_jquery: 0
@@ -26,7 +24,6 @@ module:
   config_split: 0
   config_translation: 0
   content_lock: 0
-  content_lock_timeout: 0
   content_moderation: 0
   contextual: 0
   csp: 0
@@ -56,7 +53,6 @@ module:
   google_tag: 0
   handy_cache_tags: 0
   help: 0
-  history: 0
   http_cache_control: 0
   image: 0
   inline_entity_form: 0
@@ -137,7 +133,6 @@ module:
   unity_frontpage: 0
   unity_image_styles: 0
   unity_search_pages: 0
-  update: 0
   user: 0
   views_custom_cache_tag: 0
   webform: 0

@@ -3,6 +3,8 @@ langcode: en
 status: true
 dependencies:
   config:
+    - entityqueue.entity_queue.ni_success_stories
+    - entityqueue.entity_queue.support_contacts
     - filter.format.basic_html
     - media.type.audio
     - media.type.document
